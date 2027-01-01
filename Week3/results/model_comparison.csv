@@ -1,0 +1,8 @@
+Metric,Logistic Regression,Random Forest
+Test Accuracy,0.8045,0.8045
+Precision (Survived=1),0.7931,0.84
+Recall (Survived=1),0.6667,0.6087
+F1-Score (Survived=1),0.7244,0.7059
+ROC-AUC,0.8437,0.8428
+5-Fold CV Accuracy (Train),0.7964,0.826
+Train Accuracy,0.8076,0.8708
